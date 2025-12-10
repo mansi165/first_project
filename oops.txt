@@ -1,0 +1,98 @@
+1.what is oops
+   oops stands for object oriented programming system which is based on the concept of object 
+object contains data(attributes)and functions(method)
+   oops is method of structuring programs where we create classes and based on those classes we create objects which help us to write reusable,organized and secure code
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2.why we use oops/purpose of oops
+  OOPS helps to:
+  Model real-world entities
+  Reduce code duplication
+  Improve code reusability
+  Secure data
+  Make large projects easy to manage
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+3.difference between procedural programming and oops
+ | **Feature**                 | **POP (Procedural Oriented Programming)**          | **OOP (Object Oriented Programming)**   |
+| --------------------------- | -------------------------------------------------- | --------------------------------------- |
+| **Full Form**               | Procedural Oriented Programming                    | Object Oriented Programming             |
+| **Approach**                | Program is divided into **functions**              | Program is divided into **objects**     |
+| **Focus**                   | Focus on **how to do** (procedure/steps)           | Focus on **what objects to use**        |
+| **Data Security**           | Data is **not secure**, any function can access it | Data is **secure** using encapsulation  |
+| **Data Handling**           | Functions operate on data                          | Objects contain **data + methods**      |
+| **Reusability**             | Very low reusability                               | High reusability using **inheritance**  |
+| **Real-world Mapping**      | Does NOT represent real-world entities             | Represents real-world objects           |
+| **Complex Programs**        | Hard to manage large codebases                     | Easy to manage large projects           |
+| **Examples**                | C, Pascal, BASIC                                   | Python, Java, C++, C#, Ruby             |
+| **Modularity**              | Less modular                                       | Highly modular                          |
+| **Debugging & Maintenance** | Difficult                                          | Easy (due to encapsulation and classes) |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+4.difference between class and object
+| Class             | Object                  |
+| ----------------- | ----------------------- |
+| Blueprint         | Instance of class       |
+| Logical structure | Physical entity         |
+| Created once      | Can create many objects |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+5.oops terms
+ 1.class-class is blueprint for creating objects-it contains attributes(variable)and method(functions)
+ 2.object-object is instance of class 
+ 3.constructor-constructor is special method in a class that automatically runs when the object is created 
+   __init__()
+ 4.destructor-a destructor is a special method that is called when the object is destroyed.
+ 5.attributes-attributes are variables that are belong to class or an object.they store data about object 
+   types-1.instance-Defined inside the constructor (__init__)
+                    Unique for each object
+         2.class-Shared by all objects of the class
+                 Defined inside the class but outside the constructor
+ 6.parameters-Parameters are the variable names written inside the function definition.
+ 7.arguments-Arguments are the real values passed to a function when it is called. They fill the parameters defined in the function.
+ 8.method-A method is a function defined inside a class that operates on objects or class data. It typically takes self as the first parameter and is used to access or modify object
+   attributes
+ 9.decorator-A decorator is a function that adds extra functionality to another function without changing its original code.
+             A decorator is a special function in Python that modifies the behavior of another function without changing its actual code. It uses the @decorator syntax and is commonly used             
+             for logging, authentication, and performance measurement.
+ 10.private attributes-private attributes and methods are meant to be used only within the class and are not accessible from outside the class 
+ 11.static method-A static method in Python is a method defined inside a class that does not use self or cls. It is created using the @staticmethod decorator and is used for utility or helper functions that logically belong to the class but do not need class or object data.
+  
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ del keyword:used to delete object properties or object itself
+1]encapsulation:
+     Encapsulation means wrapping data (variables) and methods (functions) inside a class and controlling access to them.
+     It protects data from being modified directly.
+  why encapsulation-
+     Protects data
+     Controls access
+     Prevents accidental modification
+     Increases security
+     Hides implementation
+  Private members:-Defined using __double underscore.
+                   Not directly accessible outside class.
+  method to access and modify private variable
+      1.get method-used to read/access the private variable
+      2.set-update/modify the private variable with validation
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2]inheritance:
+     Inheritance is an OOP concept where one class (child) can acquire the attributes and methods of another class (parent). It promotes code reuse and supports method overriding through 
+     super().
+  why do we use inheritance
+     To reuse code
+     To avoid repetition
+     To make programs easier to maintain
+     To build real-world hierarchical structures (e.g., Animal → Dog)
+  Types of inheritance:-
+      1.single=one derived class inherits from one base class
+      2.multiple=a child class inherits from multiple parent classes
+      3.multilevel=a class inherits from another child class
+      4.hierarchical=one parent class and many child class
+      5.hybrid=combination of two or more inheritance
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  TERMS 
+   *super method-super method is used to access methods of parent class
+   *class method-class method is bound to the class and receives the class as an implicit first argument
+       note-static method cant access or modify class state and generally for utility
+   *instance-An instance is a specific object created from a class.
+    Each instance has its own separate data and memory.
+    *MRO-method resolution order-when multiple inheritance is used to decide which class method to use first 
+    *property-we use @property decorator on any method in class to use method as property 
+
+  
